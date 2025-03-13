@@ -3,6 +3,7 @@
 
 ## Hardware configuration
 [一次_220201_機器構成図.pptx](https://github.com/user-attachments/files/19219522/_220201_.pptx)
+[【参考】廉価版構成機器リスト のコピー.xlsx](https://github.com/user-attachments/files/19222902/default.xlsx)
 
 ## Relocation manual
 [DKST移設マニュアル_220810初版.pptx](https://github.com/user-attachments/files/19220754/DKST._220810.pptx)

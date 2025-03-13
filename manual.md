@@ -4,6 +4,9 @@
 ## Hardware configuration
 [一次_220201_機器構成図.pptx](https://github.com/user-attachments/files/19219522/_220201_.pptx)
 
+## Relocation manual
+[DKST移設マニュアル_220810初版.pptx](https://github.com/user-attachments/files/19220754/DKST._220810.pptx)
+
 ## Operation manual
 [株式会社デンソー様向け_Web画面操作説明書 1.pdf](https://github.com/user-attachments/files/19219341/_Web.1.pdf)  
 [DKST使用方法.pptx](https://github.com/user-attachments/files/19219534/DKST.pptx)

@@ -2,7 +2,7 @@
 [株式会社デンソー様向け_DKST_環境構築手順書 1.pdf](https://github.com/user-attachments/files/19219340/_DKST_.1.pdf)
 
 ## Hardware configuration
-[DKST接続図.pptx](https://github.com/user-attachments/files/19222919/DKST.pptx)
+[DKST接続図.pptx](https://github.com/user-attachments/files/19222919/DKST.pptx)  
 [【参考】廉価版構成機器リスト のコピー.xlsx](https://github.com/user-attachments/files/19222902/default.xlsx)
 
 ## Relocation manual

@@ -1,0 +1,6 @@
+## set up manual
+[株式会社デンソー様向け_DKST_環境構築手順書 1.pdf](https://github.com/user-attachments/files/19219340/_DKST_.1.pdf)
+## Operation manual
+[株式会社デンソー様向け_Web画面操作説明書 1.pdf](https://github.com/user-attachments/files/19219341/_Web.1.pdf)
+## maintenance manual
+[株式会社デンソー様向け_マスタメンテナンス操作説明書 1.pdf](https://github.com/user-attachments/files/19219342/_.1.pdf)
